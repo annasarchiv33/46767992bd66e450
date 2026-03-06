@@ -1,0 +1,249 @@
+[Script Info]
+Title: Default Aegisub file
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.25,0:00:05.84,Main,Shand,0,0,0,,We spend our lives striving \Ntowards a just world,
+Dialogue: 0,0:00:07.29,0:00:10.82,Main,Shand,0,0,0,,but fate always tips the \Nscales one way or the other.
+Dialogue: 0,0:00:12.27,0:00:16.32,Main,Shand,0,0,0,,Now, it has played a joke on my son.
+Dialogue: 0,0:00:17.45,0:00:22.59,Main,Shand,0,0,0,,A joke of only tears, cries, and sorrow.
+Dialogue: 0,0:00:23.27,0:00:29.03,Flashback,Yang Cheng,0,0,0,,Shang Chao! Shang Chao!
+Dialogue: 0,0:00:31.75,0:00:34.48,Main,Shand,0,0,0,,If this is what the world deems fair,
+Dialogue: 0,0:00:35.84,0:00:37.59,Main,Shand,0,0,0,,I refuse to accept it.
+Dialogue: 0,0:00:38.44,0:00:41.04,Main,Shand,0,0,0,,I will grasp fate by its throat, \Nand tell it this:
+Dialogue: 0,0:00:42.11,0:00:45.61,Main,Shand,0,0,0,,since the scales have already tipped...
+Dialogue: 0,0:00:46.38,0:00:48.90,Main,Shand,0,0,0,,no one shall walk away from this
+Dialogue: 0,0:00:50.31,0:00:52.87,Main,Shand,0,0,0,,until this matter is settled.
+Dialogue: 0,0:01:21.02,0:01:22.28,Main,Yang Cheng,0,0,0,,I'm sorry...
+Dialogue: 0,0:01:24.33,0:01:25.93,Main,Shand,0,0,0,,What are you still doing here?
+Dialogue: 0,0:01:27.60,0:01:30.57,Main,Shand,0,0,0,,If you feel regret in your heart, \Nyou should go search for the murderer
+Dialogue: 0,0:01:30.57,0:01:31.79,Main,Shand,0,0,0,,and avenge Shang Chao
+Dialogue: 0,0:01:32.94,0:01:35.90,Main,Shand,0,0,0,,instead of standing here waiting \Nfor me to forgive you!
+Dialogue: 0,0:01:41.42,0:01:45.72,Main,Yang Cheng,0,0,0,,This is why I've come to you. \NTo ask for your help.
+Dialogue: 0,0:01:49.33,0:01:50.64,Main,Yang Cheng,0,0,0,,The gunner's identity...
+Dialogue: 0,0:01:51.49,0:01:52.77,Main,Yang Cheng,0,0,0,,I could vaguely tell...
+Dialogue: 0,0:01:59.11,0:02:00.57,Main,Yang Cheng,0,0,0,,The scar on his neck
+Dialogue: 0,0:02:04.81,0:02:06.31,Main,Yang Cheng,0,0,0,,was the one I left.
+Dialogue: 0,0:03:43.69,0:03:45.03,Main,Yang Cheng,0,0,0,,Why have you come?
+Dialogue: 0,0:03:47.46,0:03:49.48,Main,Xia Qing,0,0,0,,Uncle Rock had me bring you a drink.
+Dialogue: 0,0:03:50.43,0:03:51.51,Main,Yang Cheng,0,0,0,,Thanks.
+Dialogue: 0,0:03:56.21,0:03:59.92,Main,Xia Qing,0,0,0,,Why did you choose to work by yourself \Ninstead of telling the Commission's agents?
+Dialogue: 0,0:04:01.78,0:04:03.57,Main,Yang Cheng,0,0,0,,Because the one who killed Shang Chao...
+Dialogue: 0,0:04:03.57,0:04:06.44,Main,Yang Cheng,0,0,0,,was supposed to be in jail \Nfor the kidnapping incident.
+Dialogue: 0,0:04:07.85,0:04:10.87,Main,Yang Cheng,0,0,0,,So... I can't trust anyone.
+Dialogue: 0,0:04:13.69,0:04:15.20,Main,Xia Qing,0,0,0,,Not even me?
+Dialogue: 0,0:04:16.32,0:04:19.33,Main,Yang Cheng,0,0,0,,I'm sorry. I've made you \Nand Uncle Rock worry.
+Dialogue: 0,0:04:24.88,0:04:29.34,Main,Yang Cheng,0,0,0,,There's something really \Nimportant that I've got to do.
+Dialogue: 0,0:04:26.17,0:04:29.34,Sign_Basic,Text,0,0,0,,{\pos(336,94)\an8\fs14\b1\bord0\shad0\frz10.88\c&HC1C0BA&}Hero Enlighter
+Dialogue: 0,0:04:31.11,0:04:33.04,Main,Male Reporter,0,0,0,,Mr. Yang Cheng, do you have\Nany thoughts on Shang Chao's death?
+Dialogue: 0,0:04:31.85,0:04:33.77,Main - Top,Male Reporter2,0,0,0,,Please give us some information.
+Dialogue: 0,0:04:33.77,0:04:35.86,Main,Female Reporter,0,0,0,,Mr. Yang Cheng,\Ncould you tell us some information?
+Dialogue: 0,0:04:34.16,0:04:35.61,Main - Top,Male Reporter3,0,0,0,,Will you become a part of the company?
+Dialogue: 0,0:04:35.86,0:04:38.39,Main,Enlighter,0,0,0,,I've already finished investigating \Nunder Mr. Shand's orders.
+Dialogue: 0,0:04:39.02,0:04:41.02,Main,Enlighter,0,0,0,,The two kidnappers were still in jail,
+Dialogue: 0,0:04:41.37,0:04:43.11,Main,Enlighter,0,0,0,,but that was only on paper.
+Dialogue: 0,0:04:43.11,0:04:46.31,Main,Enlighter,0,0,0,,They themselves had been released \Nduring the incarceration.
+Dialogue: 0,0:04:46.94,0:04:49.75,Main,Yang Cheng,0,0,0,,Has the agent responsible \Nfor their case been found?
+Dialogue: 0,0:04:50.49,0:04:52.48,Main,Enlighter,0,0,0,,Your question would've still \Nbeen valid a week ago.
+Dialogue: 0,0:04:52.48,0:04:54.68,Main,Enlighter,0,0,0,,I've investigated that agent's whereabouts.
+Dialogue: 0,0:04:54.68,0:04:56.73,Main,Enlighter,0,0,0,,He hasn't made any moves in over a week.
+Dialogue: 0,0:04:57.19,0:05:00.43,Main,Enlighter,0,0,0,,So he's either been asleep all week,
+Dialogue: 0,0:05:00.43,0:05:03.48,Main,Enlighter,0,0,0,,or he's already no longer part of this world.
+Dialogue: 0,0:05:03.48,0:05:06.65,Main,Enlighter,0,0,0,,To go through all this trouble \Nto get those two scapegoats out,
+Dialogue: 0,0:05:06.65,0:05:09.11,Main,Enlighter,0,0,0,,these guys must have beef with you.
+Dialogue: 0,0:05:09.38,0:05:12.95,Main,Enlighter,0,0,0,,Even if they get caught again, \Nthey'd have a clear motive for this new crime.
+Dialogue: 0,0:05:13.55,0:05:16.85,Main,Enlighter,0,0,0,,That way, no one would suspect \Nanyone to be behind-the-scenes—
+Dialogue: 0,0:05:16.85,0:05:20.31,Main,Enlighter,0,0,0,,the person who wants to \Nruin you repeatedly.
+Dialogue: 0,0:05:20.82,0:05:23.66,Main,Journalist A,0,0,0,,Mr. Yang Cheng, what do you have to say \Nabout Shang Chao's murderers
+Dialogue: 0,0:05:23.66,0:05:25.23,Main,Journalist A,0,0,0,,still being on the loose?
+Dialogue: 0,0:05:28.49,0:05:31.72,Main,Journalist B,0,0,0,,Will you continue to be \Nactive as New E-Soul?
+Dialogue: 0,0:05:35.02,0:05:36.08,Main,Xia Qing,0,0,0,,Uncle Rock!
+Dialogue: 0,0:05:36.08,0:05:36.99,Main,Rock,0,0,0,,Hush.
+Dialogue: 0,0:05:37.87,0:05:41.62,Italics,Yang Cheng,0,0,0,,The title of E-Soul has \Nendured 34 long years.
+Dialogue: 0,0:05:42.63,0:05:44.58,Main,Yang Cheng,0,0,0,,I have also liked him deeply
+Dialogue: 0,0:05:45.29,0:05:49.36,Main,Yang Cheng,0,0,0,,and have fantasized about his maintaining \Npeace and justice in this world.
+Dialogue: 0,0:05:50.07,0:05:54.31,Italics,Yang Cheng,0,0,0,,But the truth is that a scale cannot be \Nbalanced by relying only on one side.
+Dialogue: 0,0:05:55.44,0:05:57.76,Italics,Yang Cheng,0,0,0,,So, rather than leaving \Nthe weights to others,
+Dialogue: 0,0:05:58.65,0:06:02.47,Italics,Yang Cheng,0,0,0,,we should become the weights ourselves.
+Dialogue: 0,0:06:03.02,0:06:07.45,Main,Yang Cheng,0,0,0,,I have decided that on the \Nday of the 34th Anniversary,
+Dialogue: 0,0:06:07.77,0:06:09.54,Italics,Yang Cheng,0,0,0,,I will...
+Dialogue: 0,0:06:10.53,0:06:12.47,Main,Yang Cheng,0,0,0,,challenge the previous E-Soul.
+Dialogue: 0,0:06:20.81,0:06:22.03,Main,Old E-Soul,0,0,0,,I'm not interested.
+Dialogue: 0,0:06:22.95,0:06:24.99,Main,MG Rep,0,0,0,,This is the perfect chance.
+Dialogue: 0,0:06:24.99,0:06:28.68,Main,MG Rep,0,0,0,,The supporters all want you to settle \Nthe score with this kid once and for all!
+Dialogue: 0,0:06:28.68,0:06:30.15,Main,MG Rep,0,0,0,,As long as you win the match,
+Dialogue: 0,0:06:30.15,0:06:33.45,Main,MG Rep,0,0,0,,your Trust Value will go up by at least 20%.
+Dialogue: 0,0:06:33.45,0:06:36.73,Main,MG Rep,0,0,0,,With that, we'll be able to work \Ntowards getting back into the top 10.
+Dialogue: 0,0:06:36.73,0:06:39.19,Main,Old E-Soul,0,0,0,,I didn't become E-Soul for some ranking.
+Dialogue: 0,0:06:39.19,0:06:40.87,Main,MG Rep,0,0,0,,It's not only ranking!
+Dialogue: 0,0:06:43.68,0:06:46.63,Main,MG Rep,0,0,0,,Do you still not see \Nwhat this really means?
+Dialogue: 0,0:06:47.35,0:06:49.67,Main,KOL-A,0,0,0,,Silence is an admission of guilt.
+Dialogue: 0,0:06:50.15,0:06:52.89,Main,KOL-A,0,0,0,,Could Old E-Soul really be the murderer?
+Dialogue: 0,0:06:52.89,0:06:55.41,Italics,News anchor,0,0,0,,Old E-Soul's Trust Value \Ncontinues to dwindle.
+Dialogue: 0,0:06:55.41,0:06:58.82,Italics,News anchor,0,0,0,,As of this week, his support \Nhas already decreased by 5%.
+Dialogue: 0,0:06:58.82,0:07:03.20,Italics,News anchor,0,0,0,,The "New and Old E-Soul Battle"\Ncontinues to be a popular topic.
+Dialogue: 0,0:07:03.66,0:07:07.43,Main,KOL-A,0,0,0,,I've long gotten tired of that \NOld E-Soul's boring, deadpan face!
+Dialogue: 0,0:07:07.43,0:07:10.61,Main,KOL-A,0,0,0,,Guys, don't you agree that this \Nhandsome face is friendlier?
+Dialogue: 0,0:07:10.61,0:07:12.62,Main,Middle-aged dude,0,0,0,,All you care about is extra useless crap.
+Dialogue: 0,0:07:12.62,0:07:14.65,Main,Middle-aged dude,0,0,0,,Give me back my money! He's already changed!
+Dialogue: 0,0:07:14.65,0:07:17.17,Main,Middle-aged dude,0,0,0,,From now on, I'll support the New E-Soul!
+Dialogue: 0,0:07:20.10,0:07:24.08,Main,MG Rep,0,0,0,,Everyone already thinks you're the \NOld E-Soul and he's the New E-Soul.
+Dialogue: 0,0:07:24.08,0:07:27.30,Main,MG Rep,0,0,0,,From just this, it's already \Nvery disadvantageous for you.
+Dialogue: 0,0:07:27.30,0:07:31.57,Main,MG Rep,0,0,0,,If you don't respond to the challenge, \Nyou're going to become an old man for real.
+Dialogue: 0,0:07:31.57,0:07:35.18,Main,MG Rep,0,0,0,,It may be a month, a week, \Nor even tomorrow...
+Dialogue: 0,0:07:35.18,0:07:37.86,Main,MG Rep,0,0,0,,but soon, you'll no longer be E-Soul!
+Dialogue: 0,0:07:48.61,0:07:50.78,Main,Rock,0,0,0,,These gloves can produce \Nsuch powerful punches...
+Dialogue: 0,0:07:52.96,0:07:56.38,Main,Xia Qing,0,0,0,,Shang Chao designed this \Ndevice for Yang Cheng.
+Dialogue: 0,0:07:57.13,0:07:59.61,Main,Xia Qing,0,0,0,,When applied onto these gloves,
+Dialogue: 0,0:07:59.61,0:08:02.30,Main,Xia Qing,0,0,0,,the reverse output will produce a \Npunching force twice as strong.
+Dialogue: 0,0:08:04.10,0:08:05.41,Main,Rock,0,0,0,,Really?
+Dialogue: 0,0:08:06.85,0:08:09.28,Main,Rock,0,0,0,,But the pillar stays still, unlike people.
+Dialogue: 0,0:08:09.87,0:08:11.88,Main,Rock,0,0,0,,How can you guarantee you'll hit him?
+Dialogue: 0,0:08:12.62,0:08:15.84,Main,Rock,0,0,0,,Furthermore, their R&D \Nis leagues above ours.
+Dialogue: 0,0:08:15.84,0:08:19.45,Main,Rock,0,0,0,,Their equipment's endurance is higher, \Nand it even has a perfect guard mode.
+Dialogue: 0,0:08:20.15,0:08:24.18,Main,Rock,0,0,0,,Once activated, you won't be \Nable to land a scratch on him.
+Dialogue: 0,0:08:24.18,0:08:25.53,Main,Yang Cheng,0,0,0,,I will hit him.
+Dialogue: 0,0:08:26.25,0:08:28.99,Main,Yang Cheng,0,0,0,,I will hit him no matter what.
+Dialogue: 0,0:08:32.78,0:08:35.10,Main,Xia Qing,0,0,0,,Yang Cheng, you should take a break.
+Dialogue: 0,0:08:36.23,0:08:38.25,Main,Yang Cheng,0,0,0,,I must be faster than him.
+Dialogue: 0,0:08:38.25,0:08:40.15,Main,Yang Cheng,0,0,0,,That's how I can break his defenses.
+Dialogue: 0,0:08:41.32,0:08:43.05,Main,Yang Cheng,0,0,0,,This is the only path left to take.
+Dialogue: 0,0:08:45.00,0:08:50.15,Main,Rock,0,0,0,,Oh, yeah. If it's reverse \Npsychology, I've got an idea.
+Dialogue: 0,0:08:51.08,0:08:54.15,Main,Rock,0,0,0,,If we could make him avoid turning on \Nthe guard system of his own volition,
+Dialogue: 0,0:08:54.15,0:08:55.40,Main,Rock,0,0,0,,wouldn't that be even better?
+Dialogue: 0,0:08:55.40,0:08:57.59,Main,Xia Qing,0,0,0,,It's not possible for Yang Cheng \Nto affect E-Soul's thinking.
+Dialogue: 0,0:08:57.59,0:08:59.15,Main,Rock,0,0,0,,No need for that.
+Dialogue: 0,0:08:59.37,0:09:02.70,Main,Rock,0,0,0,,As soon as E-Soul uses his \Nsignature move, Lightning Slash,
+Dialogue: 0,0:09:02.70,0:09:04.61,Main,Rock,0,0,0,,all of his defenses will open up.
+Dialogue: 0,0:09:05.04,0:09:06.53,Main,Yang Cheng,0,0,0,,But he won't use that.
+Dialogue: 0,0:09:07.36,0:09:10.28,Main,Yang Cheng,0,0,0,,His strongest move is usually Double Edge.
+Dialogue: 0,0:09:10.82,0:09:12.75,Main,Yang Cheng,0,0,0,,He knows this better than anyone.
+Dialogue: 0,0:09:13.43,0:09:15.01,Main,Yang Cheng,0,0,0,,Lightning Slash has a huge opening,
+Dialogue: 0,0:09:15.01,0:09:16.49,Main,Yang Cheng,0,0,0,,but its damage is much higher.
+Dialogue: 0,0:09:17.21,0:09:18.82,Main,Yang Cheng,0,0,0,,Ever since that fight,
+Dialogue: 0,0:09:20.15,0:09:21.64,Main,Yang Cheng,0,0,0,,he hasn't used it again.
+Dialogue: 0,0:09:26.19,0:09:29.32,Main,Xia Qing,0,0,0,,Yang Cheng... What if we just stop?
+Dialogue: 0,0:09:32.38,0:09:35.27,Main,Xia Qing,0,0,0,,There's a chance this might \Nbe a part of their plan.
+Dialogue: 0,0:09:35.27,0:09:37.81,Main,Xia Qing,0,0,0,,To anger you and make you overreach,
+Dialogue: 0,0:09:37.81,0:09:39.90,Main,Xia Qing,0,0,0,,so they can regain their morale.
+Dialogue: 0,0:09:40.67,0:09:42.47,Main,Xia Qing,0,0,0,,I'm becoming more and more afraid.
+Dialogue: 0,0:09:43.15,0:09:45.07,Main,Xia Qing,0,0,0,,I don't want to lose another friend.
+Dialogue: 0,0:09:47.09,0:09:51.07,Main,Rock,0,0,0,,I'm making this suggestion for a reason.
+Dialogue: 0,0:09:51.77,0:09:55.17,Main,Rock,0,0,0,,I have a way to make him give up \Ndefending and use Lightning Slash.
+Dialogue: 0,0:09:55.17,0:09:56.95,Main,Rock,0,0,0,,But you must be
+Dialogue: 0,0:09:56.95,0:10:00.15,Main,Rock,0,0,0,,confident enough that you'll hit him \Nbefore the Lightning Slash hits you.
+Dialogue: 0,0:10:02.20,0:10:05.11,Main,Yang Cheng,0,0,0,,Like I said, I'll hit him.
+Dialogue: 0,0:10:52.03,0:10:54.38,Main,Xia Qing,0,0,0,,I remember seeing you for the first time \Nat the beginning of the school year.
+Dialogue: 0,0:10:55.00,0:10:57.05,Main,Xia Qing,0,0,0,,It was raining hard at the time,
+Dialogue: 0,0:10:57.05,0:10:59.67,Main,Xia Qing,0,0,0,,and everyone was dressed up \Nfor the opening ceremonies...
+Dialogue: 0,0:11:00.67,0:11:02.50,Main,Xia Qing,0,0,0,,And not only did you arrive late,
+Dialogue: 0,0:11:02.50,0:11:03.96,Main,Xia Qing,0,0,0,,you were also covered in mud.
+Dialogue: 0,0:11:05.11,0:11:07.16,Main,Xia Qing,0,0,0,,The teacher asked you what had happened.
+Dialogue: 0,0:11:07.66,0:11:11.73,Main,Xia Qing,0,0,0,,Just as everyone thought you would \Nexplain yourself, you said...
+Dialogue: 0,0:11:13.11,0:11:15.73,Flashback,Yang Cheng,0,0,0,,Maybe I'm just a bit more down-to-earth.
+Dialogue: 0,0:11:15.73,0:11:20.56,Main,Xia Qing,0,0,0,,It wasn't until later that we found out you \Nslipped in mud while trying to save a cat.
+Dialogue: 0,0:11:22.97,0:11:25.47,Main,Xia Qing,0,0,0,,Who would've thought that dorky student
+Dialogue: 0,0:11:26.01,0:11:29.01,Main,Xia Qing,0,0,0,,would be acting as another hero on a stage?
+Dialogue: 0,0:11:29.93,0:11:33.69,Main,Xia Qing,0,0,0,,The roles were different, \Nbut you were still full of confidence.
+Dialogue: 0,0:11:35.29,0:11:39.74,Main,Xia Qing,0,0,0,,The confidence that comes from knowing \Nwhat you were doing and striving for.
+Dialogue: 0,0:11:41.92,0:11:45.45,Main,Xia Qing,0,0,0,,Now, does that confidence still exist?
+Dialogue: 0,0:11:47.14,0:11:48.98,Main,Yang Cheng,0,0,0,,I know what I'm doing.
+Dialogue: 0,0:11:50.41,0:11:52.36,Main,Xia Qing,0,0,0,,Is this really something you want to do?
+Dialogue: 0,0:11:55.50,0:11:56.31,Main,Yang Cheng,0,0,0,,Yes...
+Dialogue: 0,0:12:03.51,0:12:05.75,Main,Xia Qing,0,0,0,,Do you still remember what \NI wanted you to promise me?
+Dialogue: 0,0:12:06.97,0:12:07.74,Main,Yang Cheng,0,0,0,,Yes.
+Dialogue: 0,0:12:11.80,0:12:14.95,Main,Yang Cheng,0,0,0,,But right now, I'm not just me.
+Dialogue: 0,0:12:15.86,0:12:18.18,Main,Yang Cheng,0,0,0,,I also carry the trust of \Ntens of thousands of people.
+Dialogue: 0,0:12:20.01,0:12:21.96,Main,Yang Cheng,0,0,0,,If I run away now,
+Dialogue: 0,0:12:22.56,0:12:26.15,Main,Yang Cheng,0,0,0,,then all of my supporters will have \Nto compromise with crime and evil.
+Dialogue: 0,0:12:26.15,0:12:27.74,Main,Xia Qing,0,0,0,,This isn't running away!
+Dialogue: 0,0:12:29.52,0:12:30.42,Main,Yang Cheng,0,0,0,,Xia Qing!
+Dialogue: 0,0:12:36.49,0:12:42.49,Italics,OBTV,0,0,0,,The fight between the Old and\NNew E-Soul is about to begin!
+Dialogue: 0,0:12:39.67,0:12:42.13,Italics - Top,Female,0,0,0,,The fight between the Old and\NNew E-Soul is ready to erupt.
+Dialogue: 0,0:12:42.13,0:12:45.96,Italics - Top,Female,0,0,0,,The 34th Anniversary Event\Nis about to become the battlefield.
+Dialogue: 0,0:12:42.49,0:12:46.79,Italics,OBTV,0,0,0,,The 34th Anniversary Event\Nis about to become the battlefield!
+Dialogue: 0,0:12:57.56,0:13:04.02,Sign_Basic,Text,0,0,0,,{\pos(94,272)\fs12\fax-.2\an1\b1\c&H202229&\3c&HF3F4F1&\shad0}Battle between New and Old E-Soul, who will be the ultimate winner?
+Dialogue: 0,0:12:57.88,0:13:02.01,Main,Host,0,0,0,,I think that Old E-Soul has the \Nadvantage in battle experience
+Dialogue: 0,0:13:02.01,0:13:04.01,Main,Host,0,0,0,,and equipment from his support team.
+Dialogue: 0,0:13:13.09,0:13:16.61,Main,Guest,0,0,0,,But don't forget: in this world, \Nthe source of power is still Trust Value.
+Dialogue: 0,0:13:16.99,0:13:21.11,Main,Guest,0,0,0,,At this time, New E-Soul's supporters have \Nalready begun to overtake those of Old E-Soul.
+Dialogue: 0,0:13:21.11,0:13:23.70,Main,Guest,0,0,0,,So the deciding factor for \Nvictory in this duel...
+Dialogue: 0,0:13:23.70,0:13:26.92,Main,Guest,0,0,0,,may very well be how the supporters \Nrespond to each hero's performance.
+Dialogue: 0,0:13:34.26,0:13:43.44,Main,Audience,0,0,0,,Lucky Cyan! Lucky Cyan! Lucky Cyan!
+Dialogue: 0,0:15:31.50,0:15:34.17,Main,MG rep,0,0,0,,Stop! You can't keep fighting like this!
+Dialogue: 0,0:15:35.61,0:15:36.38,Main,Old E-Soul,0,0,0,,Why?
+Dialogue: 0,0:15:36.79,0:15:39.55,Main,MG rep,0,0,0,,All the discussion is calling \Nfor you to use Lightning Slash.
+Dialogue: 0,0:15:40.21,0:15:42.88,Main,MG rep,0,0,0,,If you try too hard to avoid it, it will \Nnegatively impact your Trust Value,
+Dialogue: 0,0:15:42.88,0:15:45.21,Main,MG Rep,0,0,0,,and that would place you at a disadvantage!
+Dialogue: 0,0:15:45.21,0:15:47.21,Italics,Old E-Soul,0,0,0,,Who is directing the discussion?
+Dialogue: 0,0:15:48.46,0:15:50.91,Flashback_Italics,Audience,0,0,0,,I've always heard about it, \Nbut I've never seen it!
+Dialogue: 0,0:15:48.46,0:15:50.91,Flashback_Italics - Top,Audience,0,0,0,,Things aren't looking good for Old E-Soul.
+Dialogue: 0,0:15:50.91,0:15:52.63,Flashback_Italics,Audience,0,0,0,,Why aren't you using it?
+Dialogue: 0,0:15:50.91,0:15:52.63,Flashback_Italics - Top,Audience,0,0,0,,Come on, enlighten us!
+Dialogue: 0,0:15:52.63,0:15:53.88,Flashback_Italics,Audience,0,0,0,,He's leading us on!
+Dialogue: 0,0:15:52.63,0:15:54.86,Flashback_Italics,Audience,0,0,0,,Didn't he say he would use Lightning Slash?
+Dialogue: 0,0:15:53.88,0:15:54.86,Flashback_Italics - Top,Audience,0,0,0,,He didn't lie to us all these years, did he?
+Dialogue: 0,0:15:55.85,0:15:59.11,Flashback,Rock,0,0,0,,With this, he can no longer \Navoid using that attack.
+Dialogue: 0,0:15:59.11,0:16:02.75,Flashback,Yang Cheng,0,0,0,,Uncle Rock, this advertising \Nmust've cost a lot, right?
+Dialogue: 0,0:16:03.30,0:16:04.87,Flashback,Rock,0,0,0,,You don't have to worry about that.
+Dialogue: 0,0:16:05.11,0:16:07.32,Flashback,Rock,0,0,0,,Just remember that you must win.
+Dialogue: 0,0:17:49.18,0:17:52.20,Main,Passerby 1,0,0,0,,Wow! New E-Soul's gear looks so cool!
+Dialogue: 0,0:17:52.20,0:17:53.68,Main,Passerby 2,0,0,0,,Yeah! I'd love to buy his merch!
+Dialogue: 0,0:17:53.68,0:17:54.81,Main,Passerby 3,0,0,0,,New E-Soul's gear looks great!
+Dialogue: 0,0:17:57.77,0:17:59.47,Main,MG rep,0,0,0,,You can't keep staying on the defensive!
+Dialogue: 0,0:17:59.47,0:18:01.35,Main,MG Rep,0,0,0,,Supporters are swaying toward his side.
+Dialogue: 0,0:18:01.35,0:18:03.24,Main,MG Rep,0,0,0,,If this goes on, you'll lose!
+Dialogue: 0,0:18:59.46,0:19:02.10,Italics,Yang Cheng,0,0,0,,I can make it! This time...!
+Dialogue: 0,0:19:11.74,0:19:12.87,Flashback,Xia Qing,0,0,0,,Shang Chao!
+Dialogue: 0,0:19:17.20,0:19:20.11,Flashback,Xia Qing,0,0,0,,Yesterday, Shang Chao confessed to me.
+Dialogue: 0,0:19:19.20,0:19:20.11,Flashback,MG rep,0,0,0,,Shang Chao!
+Dialogue: 0,0:19:20.11,0:19:20.51,Flashback,Xia Qing,0,0,0,,Shang Chao...
+Dialogue: 0,0:19:20.51,0:19:23.23,Flashback,Shang Chao (flashback?),0,0,0,,Xia Qing, this is a VIP seat \NI prepared just for you!
+Dialogue: 0,0:19:23.61,0:19:24.54,Flashback,Shang Chao (flashback?),0,0,0,,Xia Qing!
+Dialogue: 0,0:19:25.03,0:19:26.07,Flashback,Shang Chao (flashback?),0,0,0,,Xia Qing!
+Dialogue: 0,0:19:27.02,0:19:29.07,Flashback,Yang Cheng,0,0,0,,I won't hesitate anymore!
+Dialogue: 0,0:20:17.69,0:20:22.31,Flashback,Yang Cheng,0,0,0,,Uncle Rock, why is the \N"Special Love Seat" so powerful?
+Dialogue: 0,0:20:24.08,0:20:26.39,Flashback,Rock,0,0,0,,It's not really magical or anything.
+Dialogue: 0,0:20:26.80,0:20:30.58,Flashback,Rock,0,0,0,,It's just that the view and \Nthe lighting is the best,
+Dialogue: 0,0:20:30.58,0:20:32.72,Flashback,Rock,0,0,0,,so it's obviously the best \Nspot for a good confession.
+Dialogue: 0,0:20:33.35,0:20:36.54,Flashback,Rock,0,0,0,,I just set up a table there is all.
+Dialogue: 0,0:20:38.66,0:20:40.86,Flashback,Rock,0,0,0,,People are interesting creatures.
+Dialogue: 0,0:20:41.37,0:20:45.12,Flashback,Rock,0,0,0,,You can say that it doesn't \Ninfluence anything,
+Dialogue: 0,0:20:45.87,0:20:48.32,Flashback,Rock,0,0,0,,but once you set the game rules,
+Dialogue: 0,0:20:49.13,0:20:51.90,Flashback,Rock,0,0,0,,things will all fall into place.
+Dialogue: 0,0:20:53.22,0:20:56.92,Flashback,MG CEO (Rock),0,0,0,,Let's not bother with the \Nguy with 0 Trust Value.
+Dialogue: 0,0:21:01.22,0:21:04.57,Flashback,Rock,0,0,0,,I have a big order. Do you want to take it?
+Dialogue: 0,0:21:08.96,0:21:13.22,Flashback,Rock,0,0,0,,If you want your brother to live, \Nthen go finish off that fake.
+Dialogue: 0,0:21:13.22,0:21:15.55,Flashback,Da Hu,0,0,0,,Where is he? Please, let me see him first!
+Dialogue: 0,0:21:55.11,0:21:56.17,Italics,OBTV,0,0,0,,Breaking news.
+Dialogue: 0,0:21:56.17,0:21:57.88,Italics,OBTV,0,0,0,,The Commission has just announced
+Dialogue: 0,0:21:57.88,0:22:00.39,Italics,OBTV,0,0,0,,that there has been a merging\Nof E-Soul's Trust Values.
+Dialogue: 0,0:22:00.57,0:22:04.26,Italics,OBTV,0,0,0,,That means that one of the \Ntwo has already perished.
+Dialogue: 0,0:22:21.19,0:22:23.87,Main,Youngster A,0,0,0,,Eh? When did this store close?
+Dialogue: 0,0:22:23.87,0:22:25.50,Main,Youngster B,0,0,0,,Looks like it's been a while.
+Dialogue: 0,0:22:25.50,0:22:26.93,Main,Youngster C,0,0,0,,How long was it even open for?
+Dialogue: 0,0:22:26.93,0:22:28.84,Main,Youngster C,0,0,0,,Didn't they have good business, too?
+Dialogue: 0,0:22:35.85,0:22:39.75,Main,Rock,0,0,0,,The view certainly looks \Ndifferent from higher up.
+
+ 
